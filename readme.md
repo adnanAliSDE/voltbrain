@@ -1,0 +1,1 @@
+- Install FFMPEG full shared as the torchcodec needs a dll file from ffmpeg

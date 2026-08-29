@@ -258,4 +258,13 @@ Usage analytics
 ↓
 
 Anomaly detection
+```
 
+# Limitations
+
+Unsupported appliances with electrical characteristics similar to supported appliances may be classified as the nearest supported appliance.
+
+- If we want to use power features which are not much relevant right now. We will need to get the scaling factor of the kits for each sample.
+
+## References
+[HugginFace](https://huggingface.co/datasets/maduschek/WHITED)
